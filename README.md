@@ -1,18 +1,41 @@
-# 機械学習のためのPyTorch入門
+ずは11の3ファイルを作成し、`train.py` と `predict.py` が別々に実行できることを確認しましょう。# 機械学習のためのPyTorch入門
 
-Jupyter Notebookでコードを動かしながら、PyTorchの基礎を学ぶ講座です。
+Jupyter Notebookでコードを動かしながら、機械学習に必要な数学とPyTorchの基礎を段階的に学ぶ講座です。
 
-## 目次
+## 学習テーマ
 
-| 回 | ノートブック | 学ぶこと |
+| ディレクトリ | テーマ | 学習内容 |
 | --- | --- | --- |
-| 1 | [テンソルと shape](01_tensor_basic/01_tensor_basic.ipynb) | スカラー・ベクトル・行列を作り、各軸の長さを読む |
-| 2 | [テンソルの要素を取り出す](01_tensor_basic/02_tensor_indexing.ipynb) | 要素・行・列を取り出し、インデックスとスライスで形がどう変わるか確かめる |
-| 3 | [テンソルの形を変える](01_tensor_basic/03_tensor_reshape.ipynb) | `reshape()` と `-1` を試し、`unsqueeze(0)` で軸を追加する |
+| [01_tensor_basic](01_tensor_basic/) | Tensorの基礎 | Tensorの生成、shape、インデックス、スライス、reshape、unsqueeze |
+| [02_autograd](02_autograd/) | 微分と自動微分 | 微分、接線の傾き、偏微分、連鎖律、計算グラフ、PyTorchの自動微分 |
+
+※ 各ディレクトリの学習内容は、講座の進行に合わせて順次追加します。
+
+## 実行環境
+
+- Python 3
+- PyTorch
+- Matplotlib
+- Jupyter Notebook
+- Visual Studio Code
+
+## ライブラリのインストール
+
+```bash
+python -m pip install torch matplotlib ipykernel
+```
 
 ## 実行方法
 
-1. このリポジトリをクローンするか、ZIPでダウンロードして展開します。
-2. 使用するPython環境に `python -m pip install torch ipykernel` でPyTorchとJupyterカーネルをインストールします。
-3. VS CodeのJupyter拡張機能でノートブックを開き、手順2のPython環境をカーネルに選びます。
-4. コードセルを上から順に実行します。第1〜3回はCPUで実行できます。
+1. このリポジトリをクローン、またはダウンロードします。
+2. 必要なPythonライブラリをインストールします。
+3. VS CodeでJupyter Notebook（`.ipynb`）を開きます。
+4. Pythonカーネルを選択します。
+5. セルを上から順番に実行します。
+
+## 学習方針
+
+- 数学的な原理を理解する。
+- Pythonで計算し、動作を確認する。
+- PyTorchの機能と数学的な原理を結びつける。
+- 実際にコードを動かしながら理解を深める。
