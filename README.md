@@ -1,4 +1,4 @@
-ずは11の3ファイルを作成し、`train.py` と `predict.py` が別々に実行できることを確認しましょう。# 機械学習のためのPyTorch入門
+# 機械学習のためのPyTorch入門
 
 Jupyter Notebookでコードを動かしながら、機械学習に必要な数学とPyTorchの基礎を段階的に学ぶ講座です。
 
