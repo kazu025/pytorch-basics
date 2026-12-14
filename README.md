@@ -4,12 +4,14 @@ Jupyter Notebookでコードを動かしながら、機械学習に必要な数�
 
 ## 学習テーマ
 
-| ディレクトリ | テーマ | 学習内容 |
-| --- | --- | --- |
-| [01_tensor_basic](01_tensor_basic/) | Tensorの基礎 | Tensorの生成、shape、インデックス、スライス、reshape、unsqueeze |
-| [02_autograd](02_autograd/) | 微分と自動微分 | 微分、接線の傾き、偏微分、連鎖律、計算グラフ、PyTorchの自動微分 |
+| ディレクトリ | テーマ | 学習内容 | 進捗 |
+| --- | --- | --- | --- |
+| [01_tensor_basic](01_tensor_basic/) | Tensorの基礎 | Tensorの生成、shape、インデックス、スライス、reshape、unsqueeze | 第1〜3回 |
+| [02_autograd](02_autograd/) | 微分と自動微分 | 微分、接線の傾き、PyTorchの自動微分、偏微分、勾配、連鎖律、計算グラフ | 第4〜6回まで作成済み |
 
 ※ 各ディレクトリの学習内容は、講座の進行に合わせて順次追加します。
+
+現在は第6回「偏微分と勾配」まで作成済みです。次回は連鎖律を扱います。
 
 ## 実行環境
 
