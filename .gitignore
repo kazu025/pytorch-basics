@@ -2,6 +2,8 @@
 99_images
 
 # ----------------
+03_optimization/04_optimizer_sgd.ipynb
+03_optimization/05_optimizer_comparison.ipynb
 04_linear_regression
 05_neural_network
 06_model_inference
