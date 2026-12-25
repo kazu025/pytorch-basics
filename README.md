@@ -8,7 +8,7 @@ Jupyter Notebookでコードを動かしながら、機械学習に必要な数�
 | --- | --- | --- | --- |
 | [01_tensor_basic](01_tensor_basic/) | Tensorの基礎 | Tensorの生成、shape、インデックス、スライス、reshape、unsqueeze | 第1〜3回 |
 | [02_autograd](02_autograd/) | 微分と自動微分 | 微分、接線の傾き、PyTorchの自動微分、偏微分、勾配、連鎖律、計算グラフ | 第4〜8回（完了） |
-| [03_optimization](03_optimization/) | 勾配降下法と最適化 | 勾配降下法、学習率、損失関数、SGD、最適化手法の比較 | 第11回まで作成済み |
+| [03_optimization](03_optimization/) | 勾配降下法と最適化 | 勾配降下法、学習率、損失関数、SGD、最適化手法の比較 | 第9〜13回（完了） |
 
 ※ 各ディレクトリの学習内容は、講座の進行に合わせて順次追加します。
 
@@ -18,7 +18,8 @@ Jupyter Notebookでコードを動かしながら、機械学習に必要な数�
 - 第10回 [学習率と収束](03_optimization/02_learning_rate.ipynb) — 学習率による収束・振動・発散の違いを比較する。
 - 第11回 [損失関数](03_optimization/03_loss_function.ipynb) — 線形回帰の予測と正解から平均二乗誤差（MSE）を計算し、自動微分で重みを更新する。
 
-次回は、PyTorchのオプティマイザ `torch.optim.SGD` を使います。
+- 第12回 [オプティマイザの基礎](03_optimization/04_optimizer_sgd.ipynb) — `torch.optim.SGD` で重みを更新し、手書き版と結果を比較する。
+- 第13回 [オプティマイザの比較](03_optimization/05_optimizer_comparison.ipynb) — SGD・Momentum付きSGD・Adamの更新軌跡と損失の推移を比較する。
 
 ## 実行環境
 
