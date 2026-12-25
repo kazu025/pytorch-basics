@@ -1,7 +1,9 @@
 .vscode
 99_images
+98_playground
 
 # ----------------
-04_linear_regression
+04_linear_regression/03_noisy_data_and_evaluation.ipynb
+04_linear_regression/04_multiple_linear_regression.ipynb
 05_neural_network
 06_model_inference
