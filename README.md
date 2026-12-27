@@ -9,7 +9,7 @@ Jupyter Notebookでコードを動かしながら、機械学習に必要な数�
 | [01_tensor_basic](01_tensor_basic/) | Tensorの基礎 | Tensorの生成、shape、インデックス、スライス、reshape、unsqueeze | 第1〜3回 |
 | [02_autograd](02_autograd/) | 微分と自動微分 | 微分、接線の傾き、PyTorchの自動微分、偏微分、勾配、連鎖律、計算グラフ | 第4〜8回（完了） |
 | [03_optimization](03_optimization/) | 勾配降下法と最適化 | 勾配降下法、学習率、損失関数、SGD、最適化手法の比較 | 第9〜13回（完了） |
-| [04_linear_regression](04_linear_regression/) | 線形回帰 | 重みと切片の学習、学習前後の直線の比較、新しい入力の予測 | 第15回まで作成済み |
+| [04_linear_regression](04_linear_regression/) | 線形回帰 | 重みと切片の学習、`nn.Linear`、学習と評価、重回帰 | 第14〜17回（完了） |
 
 ※ 各ディレクトリの学習内容は、講座の進行に合わせて順次追加します。
 
@@ -26,6 +26,8 @@ Jupyter Notebookでコードを動かしながら、機械学習に必要な数�
 
 - 第14回 [線形回帰の基礎](04_linear_regression/01_linear_regression_basics.ipynb) — `ŷ = wx + b` の重みと切片をSGDで学習し、新しい入力に対する予測を確認する。
 - 第15回 [`nn.Linear` で線形回帰](04_linear_regression/02_linear_with_nn_linear.ipynb) — 入力の形状と重み・切片の対応を確認し、第14回の手書き版と学習結果を比較する。
+- 第16回 [ばらつきのあるデータで線形回帰](04_linear_regression/03_noisy_data_and_evaluation.ipynb) — 学習用と評価用にデータを分け、未学習のデータで予測とMSEを確認する。
+- 第17回 [重回帰](04_linear_regression/04_multiple_linear_regression.ipynb) — `nn.Linear(2, 1)` で2つの特徴量から予測し、各入力列と重みの対応を確認する。
 
 ## 実行環境
 
